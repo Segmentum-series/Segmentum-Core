@@ -66,7 +66,7 @@
 			<graphicClass>Graphic_Single</graphicClass>
 			<texPath>Things/Projectile/Seg_COTO_MeltaBeam2</texPath>
 			<shaderType>TransparentPostLight</shaderType>
-			<drawSize>2</drawSize>
+			<drawSize>1</drawSize>
 		</graphicData>
 
 		<projectile>
@@ -90,7 +90,7 @@
 				<explosionOnEnd>Flame</explosionOnEnd>
 				<explosionRadius>.9</explosionRadius>
 				<beamWidth>2</beamWidth>
-				<beamWidthDrawScale>2.5</beamWidthDrawScale>
+				<beamWidthDrawScale>1.52</beamWidthDrawScale>
 
 				<sweepRatePerTick>0.1</sweepRatePerTick>
 				<maxSweepAngle>1</maxSweepAngle>

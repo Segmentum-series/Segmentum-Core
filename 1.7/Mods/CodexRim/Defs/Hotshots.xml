@@ -1,0 +1,55 @@
+<Defs>
+<ThingDef ParentName="BaseBullet">
+		<defName>Seg_HellgunBeam</defName>
+		<label>hellgun bolt</label>
+		<description>A stabbing bolt of las energy.</description>
+		<thingClass>taranchuk_lasers.LaserProjectile</thingClass>
+		<category>Projectile</category>
+		<drawOffscreen>true</drawOffscreen>
+		<seeThroughFog>true</seeThroughFog>
+
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Projectile/Seg_Core_Lasbolt</texPath>
+			<shaderType>TransparentPostLight</shaderType>
+			<drawSize>2</drawSize>
+            <color>(255,95,31)</color>
+		</graphicData>
+
+		<projectile>
+			<damageDef>Seg_LasgunDamage</damageDef>
+			<damageAmountBase>22</damageAmountBase>
+			<armorPenetrationBase>.80</armorPenetrationBase>
+			<stoppingPower>1</stoppingPower>
+			<speed>999</speed>
+		</projectile>
+
+		<modExtensions>
+			<li Class="taranchuk_lasers.LaserProperties">
+				<damageTickRate>15</damageTickRate>
+				<lifetimeTicks>15</lifetimeTicks>
+				<chainRange>0</chainRange>
+				<maxChainTargets>0</maxChainTargets>
+				<chainDelayTicks>100000</chainDelayTicks>
+				<chainToAnything>false</chainToAnything>
+				<maxBranches>0</maxBranches>
+				<branchChance>0</branchChance>
+
+				<beamWidth>0.5</beamWidth>
+				<beamWidthDrawScale>1</beamWidthDrawScale>
+
+				<sweepRatePerTick>0</sweepRatePerTick>
+				<maxSweepAngle>0</maxSweepAngle>
+
+				<damageThingsAcrossBeamLine>false</damageThingsAcrossBeamLine>
+				<debugCells>false</debugCells>
+				<!--<endEffecterDef>Seg_Lasgun_HitEffecter</endEffecterDef>-->
+				<groundFleckDef>Seg_Lasgun_HitMote</groundFleckDef>
+				<fleckChancePerTick>0.5</fleckChancePerTick>
+
+				<textureScrollOffsetPerTick>(0, 0.1)</textureScrollOffsetPerTick>
+				<lockOnTarget>false</lockOnTarget>
+			</li>
+		</modExtensions>
+	</ThingDef>
+</Defs>

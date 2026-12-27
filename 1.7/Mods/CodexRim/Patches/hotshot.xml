@@ -1,0 +1,24 @@
+<Patch>
+<Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="BEWH_HellgunCadian"]/verbs</xpath>
+    <value><verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Seg_HellgunBeam</defaultProjectile>
+                <warmupTime>1.2</warmupTime>
+                <range>29.0</range>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>BEWH_HellgunSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        </value> 
+</Operation>
+<Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="BEWH_AstartesMeltaGun" or defName="BEWH_MeltagunCadian"]/verbs/li/defaultProjectile</xpath>
+    <value><defaultProjectile>Seg_MeltaBeam</defaultProjectile></value>
+</Operation>
+</Patch>

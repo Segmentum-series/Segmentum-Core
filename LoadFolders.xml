@@ -15,5 +15,6 @@
 		<li IfModActive = "VanillaExpanded.HelixienGas">1.7/Mods/HexGas</li>
 		<li IfModActive = "vanillaexpanded.vchemfuele">1.7/Mods/ChemExtended</li>
 		<li IfModActive = "Phonicmas.RimDark.MankindsFinest">1.7/Mods/RimDark</li>
+		<li IfModActive = "Phonicmas.CodexRimperialis.Grimworld">1.7/Mods/CodexRim</li>
 	</v1.7>
 </loadFolders>
