@@ -113,14 +113,7 @@
 				<defaultTertiaryColor>(110,110,110)</defaultTertiaryColor>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
+		
 	</ThingDef>
 
 	<!-- Flak Armour -->
@@ -217,13 +210,5 @@
 			</li>
 			<li Class="seg.CompProperties_HasBackpack" />
 		</comps>
-		<modExtensions>
-			<li Class="Core40k.DefModExtension_AvailableDrawerTabDefs">
-				<tabDefs>
-					<li>BEWH_ArmorColoring</li>
-					<li>BEWH_ArmorDecoration</li>
-				</tabDefs>
-			</li>
-		</modExtensions>
 	</ThingDef>
 </Defs>

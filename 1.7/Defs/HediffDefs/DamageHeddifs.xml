@@ -1,0 +1,19 @@
+<Defs>
+	<HediffDef>
+		<defName>Seg_SlagBurns</defName>
+		<label>slag burns</label>
+		<description>Flesh and armour subjected to melta weaponry has been turned into a molten mess. Whatever hasn't been vapourised is suffering severe secondary burns.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>600~600</disappearsAfterTicks>
+			</li>
+			<li Class="HediffCompProperties_DisappearsOnDeath" />
+			<li Class="seg.HediffCompProperties_RandomDamage">
+				<intervalTicks>60</intervalTicks>
+				<amount>5~10</amount>
+				<type>Burn</type>
+			</li>
+		</comps>
+	</HediffDef>
+</Defs>
