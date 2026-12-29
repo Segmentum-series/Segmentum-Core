@@ -41,7 +41,7 @@
 				<sweepRatePerTick>0</sweepRatePerTick>
 				<maxSweepAngle>0</maxSweepAngle>
 
-				<damageThingsAcrossBeamLine>false</damageThingsAcrossBeamLine>
+				<damageThingsAcrossBeamLine>true</damageThingsAcrossBeamLine>
 				<debugCells>false</debugCells>
 				<!--<endEffecterDef>Seg_Lasgun_HitEffecter</endEffecterDef>-->
 				<groundFleckDef>Seg_Lasgun_HitMote</groundFleckDef>
